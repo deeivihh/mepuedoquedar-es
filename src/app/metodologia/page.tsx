@@ -366,6 +366,9 @@ export default function MetodologiaPage() {
                     <p className="text-xs text-black/60 leading-relaxed">
                         <strong>¿Me puedo quedar?</strong> es un proyecto de codigo abierto donde cualquiera puede aportar sugerencias y contribuir a través de <a href="https://github.com/deeivihh/mepuedoquedar.es" target="_blank" rel="noopener noreferrer" className="text-text-2 hover:underline font-medium">GitHub</a>.
                     </p>
+                    <p className="text-xs text-black/60 leading-relaxed">
+                        Proyecto desarrollado por <a href="https://davidlh.com" target="_blank" rel="noopener noreferrer" className="text-text-2 hover:underline font-medium">David Lahoz</a> :)
+                    </p>
                     <p className="text-[11px] text-black/40 leading-relaxed pt-1">
                         Este documento se genera automáticamente a partir de la configuración técnica del sistema.
                     </p>
