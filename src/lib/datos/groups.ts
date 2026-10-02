@@ -95,7 +95,7 @@ export function getGroups(): GroupConfig[] {
       group: "ocio",
       datasets: {
         bibiliotecas: { id: "bibliotecas-bibliobuses-y-puntos-de-servicio-movil-geolocalizados", select: ["nombre_entidad", "tipo", "enlace_contenido", "localidad"] },
-        museos: { id: "museos", select: ["nombreentidad", "localidad", "enlace_al_contenido"] },
+        museos: { id: "museos", select: ["nombre_entidad", "localidad", "enlace_al_contenido"] },
         teatros: { id: "red_teatros", select: ["municipio", "sala", "direccion", "email"] },
       },
       indicators: {
