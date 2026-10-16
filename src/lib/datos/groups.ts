@@ -65,7 +65,7 @@ export function getGroups(): GroupConfig[] {
       group: "empleo",
       datasets: {
         oficinasECYL: { id: "oficinas-del-servicio-publico-de-empleo-ecyl", select: ["localidad", "enlace_al_contenido", "nombre_del_organismo"] },
-        ofertasEMPLEO: { id: "ofertas-de-empleo", select: ["localidad"] },
+        ofertasEMPLEO: { id: "ofertas-de-empleo", select: ["localidad_asset0"] },
       },
       indicators: {
         oficinasECYL: { dataset: "oficinasECYL", municipality: "localidad", operation: "count" },
